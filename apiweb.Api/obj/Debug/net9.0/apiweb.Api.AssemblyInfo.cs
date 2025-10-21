@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("apiweb.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56be9120e5302abdfc5e05985756f70cb8fc98cb")]
 [assembly: System.Reflection.AssemblyProductAttribute("apiweb.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("apiweb.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -21,4 +21,22 @@ public class ProductService
         _products.Add(product);
         return product;
     }
+
+    public Product? Update(int Id, Product productUpt)
+    {
+        var producto = _products.FirstOrDefault(p => p.Id == Id);
+        if (producto == null) return null;
+        producto.Name = productUpt.Name;
+        producto.Price = productUpt.Price;
+        
+        return producto;
+    }
+
+    public bool? Delete(int Id)
+    {
+        var product = _products.FirstOrDefault(p => p.Id == Id);
+        if (product == null) return false;
+        _products.Remove(product);
+        return true;
+    }
 }

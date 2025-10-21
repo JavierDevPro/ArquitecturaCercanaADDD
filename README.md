@@ -26,7 +26,11 @@ Comando para eliminar referencia en caso de error:
 
         dotnet remove ./apiweb.Application/apiweb.Application.csproj reference ../apiweb.Infrastructure/apiweb. Infrastructure.csproj
 
-Comando adecuado para correr la api:
+En Primera instancia como buena practica eliminar los archivos residuales que se crean al ejecutar las new class luego empezar a desarrollar finalmente
+empezando por los modelos.
 
+antes de empezar una breve explicacion de como funcionan los modelos y porque 
+
+Comando adecuado para correr la api:
 
         dotnet run --project apiweb.Api

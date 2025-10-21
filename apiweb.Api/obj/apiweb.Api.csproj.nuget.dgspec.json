@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Api/apiweb.Api.csproj": {}
+    "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Api/apiweb.Api.csproj": {}
   },
   "projects": {
-    "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Api/apiweb.Api.csproj": {
+    "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Api/apiweb.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Api/apiweb.Api.csproj",
+        "projectUniqueName": "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Api/apiweb.Api.csproj",
         "projectName": "apiweb.Api",
-        "projectPath": "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Api/apiweb.Api.csproj",
+        "projectPath": "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Api/apiweb.Api.csproj",
         "packagesPath": "/home/javierdevpro/.nuget/packages/",
-        "outputPath": "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Api/obj/",
+        "outputPath": "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Api/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/javierdevpro/.nuget/NuGet/NuGet.Config"
@@ -26,8 +26,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Application/apiweb.Application.csproj": {
-                "projectPath": "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Application/apiweb.Application.csproj"
+              "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Application/apiweb.Application.csproj": {
+                "projectPath": "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Application/apiweb.Application.csproj"
               }
             }
           }
@@ -76,14 +76,14 @@
         }
       }
     },
-    "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Application/apiweb.Application.csproj": {
+    "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Application/apiweb.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Application/apiweb.Application.csproj",
+        "projectUniqueName": "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Application/apiweb.Application.csproj",
         "projectName": "apiweb.Application",
-        "projectPath": "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Application/apiweb.Application.csproj",
+        "projectPath": "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Application/apiweb.Application.csproj",
         "packagesPath": "/home/javierdevpro/.nuget/packages/",
-        "outputPath": "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Application/obj/",
+        "outputPath": "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Application/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/javierdevpro/.nuget/NuGet/NuGet.Config"
@@ -98,8 +98,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/apiweb.Domain.csproj": {
-                "projectPath": "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/apiweb.Domain.csproj"
+              "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Domain/apiweb.Domain.csproj": {
+                "projectPath": "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Domain/apiweb.Domain.csproj"
               }
             }
           }
@@ -139,14 +139,14 @@
         }
       }
     },
-    "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/apiweb.Domain.csproj": {
+    "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Domain/apiweb.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/apiweb.Domain.csproj",
+        "projectUniqueName": "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Domain/apiweb.Domain.csproj",
         "projectName": "apiweb.Domain",
-        "projectPath": "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/apiweb.Domain.csproj",
+        "projectPath": "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Domain/apiweb.Domain.csproj",
         "packagesPath": "/home/javierdevpro/.nuget/packages/",
-        "outputPath": "/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/obj/",
+        "outputPath": "/home/javierdevpro/Escritorio/Projects/RutaAv/ArquitecturaCercanaADDD/apiweb.Domain/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/javierdevpro/.nuget/NuGet/NuGet.Config"

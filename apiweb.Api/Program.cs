@@ -37,6 +37,17 @@ app.MapPost("/addProduct", (Product product,ProductService service) =>
     return Results.Created($"/products/{product.Id}", create);
 });
 
+app.MapPut("/editProduct/{Id:int}", (int Id, Product product, ProductService service) =>
+{
+    var update = service.Update(Id, product);
+    return Results.Ok(update);
+});
+
+app.MapDelete("/deleteProduct/{Id:int}", (int Id, ProductService service) =>
+{
+    return Results.Ok(service.Delete(Id));
+});
+
 app.MapGet("/getCustomers", (CustomerService service) =>
 {
     return Results.Ok(service.GetAll());
@@ -58,20 +69,6 @@ app.MapDelete("/deleteCustomer/{id:int}", (int id, CustomerService service) =>
 {
     return Results.Ok(service.Delete(id));
 });
-
-app.MapGet("/weatherforecast", () =>
-{
-    var forecast =  Enumerable.Range(1, 5).Select(index =>
-        new WeatherForecast
-        (
-            DateOnly.FromDateTime(DateTime.Now.AddDays(index)),
-            Random.Shared.Next(-20, 55),
-            summaries[Random.Shared.Next(summaries.Length)]
-        ))
-        .ToArray();
-    return forecast;
-})
-.WithName("GetWeatherForecast");
 
 app.Run();
 
