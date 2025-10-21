@@ -1,0 +1,11 @@
+/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/bin/Debug/net9.0/apiweb.Domain.deps.json
+/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/bin/Debug/net9.0/apiweb.Domain.dll
+/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/bin/Debug/net9.0/apiweb.Domain.pdb
+/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/obj/Debug/net9.0/apiweb.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/obj/Debug/net9.0/apiweb.Domain.AssemblyInfoInputs.cache
+/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/obj/Debug/net9.0/apiweb.Domain.AssemblyInfo.cs
+/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/obj/Debug/net9.0/apiweb.Domain.csproj.CoreCompileInputs.cache
+/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/obj/Debug/net9.0/apiweb.Domain.dll
+/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/obj/Debug/net9.0/refint/apiweb.Domain.dll
+/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/obj/Debug/net9.0/apiweb.Domain.pdb
+/home/javierdevpro/Escritorio/RutaAvanzada/W1P2/APPTOTAL/apiweb.Domain/obj/Debug/net9.0/ref/apiweb.Domain.dll
